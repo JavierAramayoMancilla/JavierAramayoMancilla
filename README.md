@@ -14,15 +14,21 @@
 
 ## 01 · Sobre mí
 
-<p align="center">
-  <img src="assets/Luffy-Fat.gif" width="220" alt="Luffy comiendo" />
-</p>
-
-Estudiante de Ingeniería de Sistemas y desarrollador de software en formación, con base en Tarija, Bolivia.
-
-- **Intereses:** backend, arquitectura de software, microservicios, inteligencia artificial y sistemas multiagente.
-- **También:** programación competitiva.
-- **Stack principal:** C#, PostgreSQL, TypeScript y React.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p>Estudiante de Ingeniería de Sistemas y desarrollador de software en formación, con base en Tarija, Bolivia.</p>
+      <ul>
+        <li><b>Intereses:</b> backend, arquitectura de software, microservicios, inteligencia artificial y sistemas multiagente.</li>
+        <li><b>También:</b> programación competitiva.</li>
+        <li><b>Stack principal:</b> C#, PostgreSQL, TypeScript y React.</li>
+      </ul>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://imgs.search.brave.com/zWZ3fBsfw6czC4qD3LYnATzDsVA_Nun6KysOYRpvDfM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS50ZW5vci5jb20v/QVFhLXNHQlc2SllB/QUFBTS9sdWZmeS1n/b3Jkby1sdWZmeS1n/b3JkaW5oby5naWY.gif" width="320" alt="Luffy comiendo" />
+    </td>
+  </tr>
+</table>
 
 ## 02 · Stack
 
@@ -110,7 +116,7 @@ Estudiante de Ingeniería de Sistemas y desarrollador de software en formación,
 </p>
 
 <p align="center">
-  <img src="assets/Griffith.webp" width="180" alt="Griffith" />
+  <img src="https://imgs.search.brave.com/xbBz4FELxDfUierWH14xyddbfl7VqeYvJLWIY-hJ4mg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzlkL2Zi/L2UxLzlkZmJlMTM3/Mjc0NmY2YTBiNDZi/MGE2MzY5NTU3Njg4/LmpwZw" width="180" alt="Griffith" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,100:4C1D95&height=120&section=footer" width="100%" alt="" />
